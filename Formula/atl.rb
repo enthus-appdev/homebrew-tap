@@ -5,21 +5,21 @@
 class Atl < Formula
   desc "Jira and Confluence CLI - a CLI alternative to the Atlassian MCP"
   homepage "https://github.com/enthus-appdev/atl-cli"
-  version "1.16.1"
+  version "1.17.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.16.1/atl_1.16.1_darwin_amd64.tar.gz"
-      sha256 "ff5f1a744366ea59fc83be2380449eaff944bccb325ff329375e364be75369c6"
+      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.17.0/atl_1.17.0_darwin_amd64.tar.gz"
+      sha256 "02a2a6e69b056454135eec379b77d8e376a7597cff1c279ad813d84d2eb253e3"
 
       define_method(:install) do
         bin.install "atl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.16.1/atl_1.16.1_darwin_arm64.tar.gz"
-      sha256 "febf272cbaba7a4be176ba33792ad450c4ecf9882e9fea0bab99633be471c284"
+      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.17.0/atl_1.17.0_darwin_arm64.tar.gz"
+      sha256 "31bb3a01cf14f930e1bd4a719be7a65f7b1445e59c7bcf3bac8fbf9fa71b134f"
 
       define_method(:install) do
         bin.install "atl"
@@ -29,15 +29,15 @@ class Atl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.16.1/atl_1.16.1_linux_amd64.tar.gz"
-      sha256 "517c7a2e5a76a4dba3b6cbe85d6da3d55127fd25c0afadae92c210585bed719d"
+      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.17.0/atl_1.17.0_linux_amd64.tar.gz"
+      sha256 "6012739f86aeb66ba07a383d071bef6158e43143b40c53fabf678e605b50747a"
       define_method(:install) do
         bin.install "atl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.16.1/atl_1.16.1_linux_arm64.tar.gz"
-      sha256 "4ecc2d8747f80c36c94a5c5280483f39bc2deb503bf01294db8481fd3c14be49"
+      url "https://github.com/enthus-appdev/atl-cli/releases/download/v1.17.0/atl_1.17.0_linux_arm64.tar.gz"
+      sha256 "5d4eef515e80e186a913d7ff989dc9a2ce674e1e2aaa0d60c661c0425f15b852"
       define_method(:install) do
         bin.install "atl"
       end
